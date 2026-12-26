@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Éteins la grille</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect rx=%2220%22 width=%22100%22 height=%22100%22 fill=%22%237770d9%22/></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">PUZZLE #<span id="levelNumber">1</span></p>
+          <h1>Éteins la grille</h1>
+        </div>
+        <button id="newGame" class="icon-button" type="button" aria-label="Nouvelle partie">↻</button>
+      </header>
+
+      <section class="stats" aria-label="Statistiques">
+        <div><span>Coups</span><strong id="moves">0</strong></div>
+        <div><span>Meilleur</span><strong id="best">—</strong></div>
+        <div><span>Progression</span><strong id="progress">0 / 5</strong></div>
+      </section>
+
+      <section id="board" class="board" aria-label="Grille de jeu"></section>
+
+      <p id="message" class="message" aria-live="polite">
+        Appuie sur une case pour inverser sa ligne et sa colonne.
+      </p>
+
+      <button id="hint" class="hint-button" type="button">Indice</button>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
